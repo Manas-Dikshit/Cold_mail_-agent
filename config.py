@@ -25,7 +25,7 @@ class Settings:
     zoho_app_password: str = os.getenv("ZOHO_APP_PASSWORD", "")
 
     # ---- SMTP connection (fixed, not credentials) ----
-    smtp_host: str = "smtp.zoho.com"
+    smtp_host: str = "smtp.zoho.in"
     smtp_port: int = 465  # SSL
 
     # ---- Sending behavior ----
