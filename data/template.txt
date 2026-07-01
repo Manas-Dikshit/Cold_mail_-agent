@@ -1,0 +1,13 @@
+Subject: {{BrandName}} x The Good Shelf — quick idea
+
+Hello {{ContactName}},
+
+We came across {{BrandName}} and think it would be a great fit for The Good Shelf.
+
+We work with brands in the {{Category}} space and help them reach new customers.
+Loved what you're doing over at {{Website}} — really stands out for a brand based in {{City}}.
+
+Would you be open to a quick chat this week to explore a potential fit?
+
+Regards,
+The Good Shelf Team
