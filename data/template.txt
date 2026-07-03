@@ -1,13 +1,21 @@
-Subject: {{BrandName}} x The Good Shelf — quick idea
+Subject: Helping {{BRAND_NAME}} scale offline retail (no deposits)
 
-Hello {{ContactName}},
 
-We came across {{BrandName}} and think it would be a great fit for The Good Shelf.
+Hi {{BRAND_NAME}} Team,
 
-We work with brands in the {{Category}} space and help them reach new customers.
-Loved what you're doing over at {{Website}} — really stands out for a brand based in {{City}}.
+I came across {{BRAND_NAME}} and all the products while exploring {{PRODUCT_CATEGORY}} products. I really liked the simplicity and unique market positioning.
 
-Would you be open to a quick chat this week to explore a potential fit?
+I’m part of The Good Shelf, a Shelf-as-a-Service platform that helps brands like yours get into physical retail stores without the usual friction (deposits, logistics, long negotiations, zero promotions).
+
+Here’s how we work:
+• Shelf Booking: Monthly model, no lock-ins or heavy deposits
+• Full Operations: We manage restocking, logistics, and billing
+• Targeted Placement: We place products where your customers already shop
+• In store Promotion: Shelf talker, Poster, Point of sale Design , counter top.	
+
+Quick example: Mevyl Luxury Solid Perfume generated ₹12,000+ in just 15 days across only 5 Bengaluru stores. Within 45 days, the brand identified its winning variant through real market validation. Early traction turned into a clear roadmap for confident scaling.
+
+Happy to share setup images. Would you like to connect this week or next week for a quick 15-min chat?
 
 Regards,
 The Good Shelf Team
